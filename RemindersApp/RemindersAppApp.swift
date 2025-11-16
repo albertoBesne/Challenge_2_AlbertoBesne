@@ -5,13 +5,17 @@
 //  Created by Alberto Besne Cabrera on 14/11/25.
 //
 
-import SwiftUI
+internal import SwiftUI
 
 @main
-struct RemindersAppApp: App {
+struct AcademyRemindersApp: App {
+    @StateObject var store = ReminderStore()     // ← Crear una sola instancia global
+
     var body: some Scene {
         WindowGroup {
-            ContentView()
+            SplashScreenView()
+                .environmentObject(store)        // ← Inyectar en toda la app
         }
     }
 }
+

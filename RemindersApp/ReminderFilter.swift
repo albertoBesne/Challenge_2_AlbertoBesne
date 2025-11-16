@@ -6,3 +6,13 @@
 //
 
 import Foundation
+
+enum ReminderFilter {
+    case all
+    case today
+    case scheduled
+    case flagged
+    case completed
+    case projects
+}
+

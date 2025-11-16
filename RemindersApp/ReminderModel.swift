@@ -6,3 +6,14 @@
 //
 
 import Foundation
+internal import SwiftUI
+
+struct Reminder: Identifiable, Codable, Equatable {
+    var id = UUID()
+    var title: String
+    var notes: String
+    var dueDate: Date
+    var isFlagged: Bool
+    var isCompleted: Bool
+}
+

@@ -5,7 +5,7 @@
 //  Created by Alberto Besne Cabrera on 14/11/25.
 //
 
-import SwiftUI
+internal import SwiftUI
 
 struct ContentView: View {
     var body: some View {
